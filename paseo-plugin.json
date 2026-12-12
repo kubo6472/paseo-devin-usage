@@ -1,0 +1,8 @@
+{
+  "id": "devin-usage",
+  "name": "Devin usage",
+  "description": "Shows the signed-in Devin CLI account's plan quota and overage in Paseo Usage.",
+  "requirements": {
+    "paseo": ">=0.19.2"
+  }
+}
